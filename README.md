@@ -106,8 +106,8 @@ vidgenius/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/gauravtrehan/VidGenius-AI.git
-   cd VidGenius-AI
+   git clone https://github.com/GT1055/VidGenius-Social-Platform.git
+   cd VidGenius-Social-Platform
    ```
 
 2. **Set up environment variables**
@@ -302,7 +302,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 For support, please contact:
 - Email: support@vidgenius.ai
-- GitHub Issues: https://github.com/gauravtrehan/VidGenius-AI/issues
+- GitHub Issues: https://github.com/GT1055/VidGenius-Social-Platform/issues
 
 ## 🏆 Acknowledgments
 
